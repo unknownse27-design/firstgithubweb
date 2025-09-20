@@ -1,0 +1,429 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+}
+
+/* Header */
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 20px 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+  color: #fff;
+  font-size: 18px;
+}
+
+nav .logo img {
+  height: 80px;
+  width: 100px;
+}
+
+nav .nav-links {
+  list-style-type: none;
+  display: flex;
+}
+
+nav .nav-links li {
+  margin: 0 15px;
+}
+
+nav .nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+nav .order-button {
+  background-color: #ff6f00;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  text-align: center;
+}
+
+.hero-text {
+  max-width: 600px;
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 50px;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+}
+
+.hero-text p {
+  font-size: 30px;
+  color: #555;
+  margin-bottom: 80px;
+  line-height: 1.6;
+}
+
+.hero-image img {
+  width: 800px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.reservation-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #ff6600;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 30px;
+  transition: background-color 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.reservation-btn:hover {
+  background-color: #e65c00;
+}
+
+/* Menu Section */
+.menu-section {
+  background-color: white;
+  padding: 60px 100px;
+  text-align: center;
+}
+
+.menu-text h2 {
+  font-size: 30px;
+  color: #ff6600;
+  margin-bottom: 10px;
+}
+
+.menu-text p {
+  font-size: 40px;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.menu-categories {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.menu-categories a {
+  text-decoration: none;
+  display: inline-block;
+  padding: 15px 30px;
+  margin: 0 10px;
+  font-size: 18px;
+  color: #333;
+  border: 2px solid transparent;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.menu-categories a:hover {
+  background-color: #ff6600;
+  color: white;
+}
+
+.popular-foods {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+
+.popular-item {
+  width: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  background-color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.popular-item:hover {
+  transform: translateY(-5px);
+}
+
+.popular-item img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content .title {
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+/* Image Section */
+.image-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 20px 0;
+}
+
+.image-container img {
+  width: 33.33%;
+  height: 400px;
+  object-fit: cover;
+}
+
+/* About Section */
+.about {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #fff;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* Contact Section */
+.contact {
+  padding: 50px 20px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact input,
+.contact textarea {
+  padding: 10px;
+  font-size: 1rem;
+  margin: 10px;
+  width: 300px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.contact .submit-btn {
+  background-color: #ff6f00;
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+footer .social-media {
+  margin-bottom: 10px;
+}
+
+footer .social-media a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 1.2rem;
+}
+
+footer p {
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+/* Media Queries */
+
+/* Tablet (Between 768px and 992px) */
+@media (max-width: 992px) {
+  
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 40px;
+  }
+
+  .hero-image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .menu-categories {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-categories a {
+    margin-bottom: 10px;
+  }
+
+  .image-container {
+    flex-direction: column;
+  }
+
+  .image-container img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+  }
+
+  .popular-foods {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .popular-item {
+    width: 100%;
+  }
+
+  .contact input,
+  .contact textarea {
+    width: 80%;
+  }
+
+}
+
+/* Mobile (Between 480px and 767px) */
+@media (max-width: 768px) {
+
+  nav {
+                flex-direction: column;
+                justify-content: center;
+                gap: 20px;
+            }
+
+            nav .nav-links {
+                order: 2;
+                width: 100%;
+                text-align: center;
+            }
+
+            nav .order-button {
+                order: 3;
+            }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .hero-text p {
+    font-size: 18px;
+    margin-bottom: 40px;
+  }
+
+  .menu-text p {
+    font-size: 30px;
+  }
+
+  .menu-categories a {
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+
+  .popular-foods {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .popular-item {
+    width: 100%;
+  }
+
+  .image-container img {
+    width: 100%;
+    height: 200px;
+  }
+
+  .contact input,
+  .contact textarea {
+    width: 90%;
+  }
+}
+
+/* Extra Small Mobile (Under 480px) */
+@media (max-width: 480px) {
+
+  nav {
+                flex-direction: column;
+                justify-content: center;
+                gap: 20px;
+            }
+
+            nav .nav-links {
+                order: 2;
+                width: 100%;
+                text-align: center;
+            }
+
+            nav .order-button {
+                order: 3;
+            }
+
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .reservation-btn,
+  .order-button {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  footer .social-media a {
+    font-size: 1rem;
+  }
+
+  .contact input,
+  .contact textarea {
+    width: 90%;
+  }
+}
+
+
